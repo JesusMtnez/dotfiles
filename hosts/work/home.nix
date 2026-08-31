@@ -1,5 +1,7 @@
 { pkgs, ... }:
 {
+  targets.genericLinux.enable = true;
+
   home.username = "jesus";
   home.homeDirectory = "/home/jesus";
 
