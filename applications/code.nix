@@ -7,8 +7,8 @@
     };
   };
 
-  programs.vscode = {
-    package = latestPkgs.vscode;
+  programs.vscodium = {
+    package = latestPkgs.vscodium;
     enable = true;
     mutableExtensionsDir = false;
 
@@ -82,9 +82,7 @@
         jnoortheen.nix-ide
         # flix.flix
         pkgs.vscode-marketplace.golang.go
-        pkgs.vscode-marketplace.casualjim.gotemplate
         # pkgs.vscode-marketplace.ms-python.python
-        # redhat.ansible
         redhat.vscode-yaml
         # rust-lang.rust-analyzer
         scala-lang.scala
