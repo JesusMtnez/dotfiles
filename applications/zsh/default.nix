@@ -28,7 +28,13 @@
         if [[ -r \"''${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-''${(%):-%n}.zsh\" ]]; then
           source "''${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-''${(%):-%n}.zsh"
         fi
+
+        # Ensure local bin is in PATH (for tools installed outside nix)
+        if [[ -d "$HOME/.local/bin" ]]; then
+          export PATH="$HOME/.local/bin:$PATH"
+        fi
       '')
+
       (lib.mkAfter ''
         # Source other resource
         [ -f $HOME/.localrc ] && source $HOME/.localrc # Local configuration
@@ -48,9 +54,11 @@
             exa -lh # ls -lh
         }
 
-        # Source mise
-        if command -v mise &> /dev/null; then
+        # Source mise (with fallbacks for common install locations)
+        if command -v mise >/dev/null 2>&1; then
           eval "$(mise activate zsh)"
+        elif [[ -x "$HOME/.local/bin/mise" ]]; then
+          eval "$("$HOME/.local/bin/mise" activate zsh)"
         fi
       '')
     ];
