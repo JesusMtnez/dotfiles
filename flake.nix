@@ -22,7 +22,7 @@
 
     catppuccin = {
       url = "github:catppuccin/nix/main";
-      inputs.nixpkgs.follows = "nixpkgs";
+      # inputs.nixpkgs.follows = "nixpkgs";
     };
 
     autofirma = {
