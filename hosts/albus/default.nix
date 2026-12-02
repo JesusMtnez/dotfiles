@@ -82,7 +82,7 @@
     masterpdfeditor4
     latestPkgs.portfolio
     latestPkgs.sleek-todo
-    transmission_4-qt6
+    transmission_4-qt
     vlc
     wl-clipboard
   ];
@@ -100,5 +100,5 @@
     ];
   };
 
-  home.stateVersion = "26.05";
+  home.stateVersion = "26.11";
 }
