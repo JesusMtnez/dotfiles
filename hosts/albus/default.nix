@@ -91,11 +91,33 @@
     update.onActivation = true;
     update.auto.enable = true;
     update.auto.onCalendar = "daily";
+    remotes = [
+      {
+        name = "flathub";
+        location = "https://dl.flathub.org/repo/flathub.flatpakrepo";
+      }
+      {
+        name = "artcraft-oci";
+        location = "https://getartcraft.com/artcraft-oci.flatpakrepo";
+      }
+    ];
     packages = [
       "com.discordapp.Discord"
       "com.spotify.Client"
       "org.libreoffice.LibreOffice"
       "org.telegram.desktop"
+      {
+        origin = "artcraft-oci";
+        appId = "ai.storyteller.gridcraft";
+      }
+      {
+        origin = "artcraft-oci";
+        appId = "ai.storyteller.wordcraft";
+      }
+      {
+        origin = "artcraft-oci";
+        appId = "ai.storyteller.pdfcraft";
+      }
     ];
   };
 
