@@ -79,7 +79,6 @@
     kdePackages.kdenlive
     krita
     keepassxc
-    masterpdfeditor4
     latestPkgs.portfolio
     latestPkgs.sleek-todo
     transmission_4-qt
