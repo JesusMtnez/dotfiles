@@ -130,6 +130,8 @@
   ];
 
   services.flatpak.enable = true;
+  services.orca.enable = false;
+  services.speechd.enable = false;
 
   programs = {
     appimage = {
@@ -140,6 +142,11 @@
     gnupg.agent = {
       enable = true;
       enableSSHSupport = true;
+    };
+    kde-pim = {
+      kmail = false;
+      kontact = false;
+      merkuro = false;
     };
     virt-manager.enable = true;
   };
