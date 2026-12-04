@@ -24,8 +24,8 @@ _using nix to rule them all_
 |   Name    |                                                                                                                         |                OS                 |  DE   |    Use     |
 | :-------: | :---------------------------------------------------------------------------------------------------------------------: | :-------------------------------: | :---: | :--------: |
 |  `albus`  |                               <img width="18" src="https://cdn.simpleicons.org/nixos" />                                |            NixOS 26.11            |  KDE  | _Personal_ |
-|  `work`   | <img width="18" src="https://cdn.simpleicons.org/kubuntu" /> <img width="18" src="https://cdn.simpleicons.org/nixos" /> |     Kubuntu 26.04 with `nix`      |  KDE  |   _Work_   |
-| `minerva` |                               <img width="18" src="https://cdn.simpleicons.org/nixos" />                                | NixOS 26.05 ([See HomeLab][homelab]) |   -   |  _Server_  |
+|  `work`   | <img width="18" src="https://cdn.simpleicons.org/kubuntu" /> <img width="18" src="https://cdn.simpleicons.org/nixos" /> |     Kubuntu 26.10 with `nix`      |  KDE  |   _Work_   |
+| `minerva` |                               <img width="18" src="https://cdn.simpleicons.org/nixos" />                                | NixOS 26.11 ([See HomeLab][homelab]) |   -   |  _Server_  |
 
   [homelab]: https://codeberg.org/JesusMtnez/homelab
 

@@ -17,6 +17,7 @@
   ];
 
   catppuccin = {
+    autoEnable = true;
     enable = true;
     flavor = "frappe";
   };
@@ -36,5 +37,5 @@
   programs.home-manager.enable = true;
   programs.jq.enable = true;
 
-  home.stateVersion = "26.05";
+  home.stateVersion = "26.11";
 }
