@@ -9,7 +9,7 @@
   nixpkgs = {
     config.allowUnfree = true;
     config.packageOverrides = {
-      jre = pkgs.jdk25_headless;
+      jre = pkgs.jre25_minimal;
       jdk = pkgs.jdk25_headless;
     };
     overlays = [

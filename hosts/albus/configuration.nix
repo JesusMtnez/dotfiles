@@ -5,9 +5,6 @@
 
   nix = {
     package = pkgs.nixVersions.latest;
-    extraOptions = ''
-      experimental-features = nix-command flakes
-    '';
     gc = {
       automatic = true;
       dates = "weekly";
@@ -85,6 +82,7 @@
 
   services.avahi = {
     enable = true;
+    nssmdnsFull = true;
     nssmdns4 = true;
     nssmdns6 = true;
   };
