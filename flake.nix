@@ -26,7 +26,7 @@
     };
 
     autofirma = {
-      url = "github:nix-community/autofirma-nix/develop";
+      url = "github:nix-community/autofirma-nix/main";
       # inputs.nixpkgs.follows = "nixpkgs";
       # inputs.home-manager.follows = "home";
     };
