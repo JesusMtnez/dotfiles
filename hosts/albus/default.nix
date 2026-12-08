@@ -71,7 +71,6 @@
     audacity
     latestPkgs.brave
     calibre
-    latestPkgs.dbeaver-bin
     firefox
     filezilla
     gimp-with-plugins
@@ -79,7 +78,6 @@
     kdePackages.kdenlive
     krita
     keepassxc
-    latestPkgs.portfolio
     transmission_4-qt
     vlc
     wl-clipboard
@@ -104,6 +102,8 @@
       "com.discordapp.Discord"
       "com.github.ransome1.sleek"
       "com.spotify.Client"
+      "io.dbeaver.DBeaverCommunity"
+      "info.portfolio_performance.PortfolioPerformance"
       "org.libreoffice.LibreOffice"
       "org.telegram.desktop"
       {
