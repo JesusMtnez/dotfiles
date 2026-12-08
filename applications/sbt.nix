@@ -8,7 +8,7 @@
       {
         org = "ch.epfl.scala";
         artifact = "sbt-bloop";
-        version = "2.1.3";
+        version = "2.1.4";
       }
       {
         org = "io.spray";
