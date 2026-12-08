@@ -80,7 +80,6 @@
     krita
     keepassxc
     latestPkgs.portfolio
-    latestPkgs.sleek-todo
     transmission_4-qt
     vlc
     wl-clipboard
@@ -103,6 +102,7 @@
     ];
     packages = [
       "com.discordapp.Discord"
+      "com.github.ransome1.sleek"
       "com.spotify.Client"
       "org.libreoffice.LibreOffice"
       "org.telegram.desktop"
