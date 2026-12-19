@@ -119,6 +119,11 @@
         appId = "ai.storyteller.pdfcraft";
       }
     ];
+    overrides.settings = {
+      "ai.storyteller.gridcraft".Context.sockets = [ "!fallback-x11" ];
+      "ai.storyteller.wordcraft".Context.sockets = [ "!fallback-x11" ];
+      "ai.storyteller.pdfcraft".Context.sockets = [ "!fallback-x11" ];
+    };
   };
 
   home.stateVersion = "26.11";
