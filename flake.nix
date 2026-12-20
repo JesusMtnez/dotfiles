@@ -30,6 +30,11 @@
       # inputs.nixpkgs.follows = "nixpkgs";
       # inputs.home-manager.follows = "home";
     };
+
+    nixos-hardware = {
+      url = "github:NixOS/nixos-hardware/master";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -41,6 +46,7 @@
       nix-vscode-extensions,
       catppuccin,
       autofirma,
+      nixos-hardware,
       ...
     }:
     let
@@ -94,6 +100,32 @@
                     autofirma.homeManagerModules.default
                     nix-flatpak.homeManagerModules.nix-flatpak
                     ./hosts/albus/default.nix
+                  ];
+                };
+              };
+            }
+          ];
+        };
+
+        sirius = nixpkgs.lib.nixosSystem {
+          system = "x86_64-linux";
+          specialArgs = { };
+          modules = [
+            ./hosts/common.nix
+            ./hosts/sirius/configuration.nix
+            nixos-hardware.nixosModules.apple-macbook-pro-12-1
+
+            home.nixosModules.home-manager
+            {
+              home-manager = {
+                useUserPackages = true;
+                backupFileExtension = ".bak";
+                users.user = {
+                  imports = [
+                    catppuccin.homeModules.catppuccin
+                    autofirma.homeManagerModules.default
+                    nix-flatpak.homeManagerModules.nix-flatpak
+                    ./hosts/sirius/default.nix
                   ];
                 };
               };

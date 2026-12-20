@@ -23,8 +23,9 @@ _using nix to rule them all_
 
 |   Name    |                                                                                                                         |                OS                 |  DE   |    Use     |
 | :-------: | :---------------------------------------------------------------------------------------------------------------------: | :-------------------------------: | :---: | :--------: |
-|  `albus`  |                               <img width="18" src="https://cdn.simpleicons.org/nixos" />                                |            NixOS 26.11            |  KDE  | _Personal_ |
-|  `work`   | <img width="18" src="https://cdn.simpleicons.org/kubuntu" /> <img width="18" src="https://cdn.simpleicons.org/nixos" /> |     Kubuntu 26.10 with `nix`      |  KDE  |   _Work_   |
+|  `albus`  |                               <img width="18" src="https://cdn.simpleicons.org/nixos" />                                |            NixOS 26.11            |  <img width="18" src="https://cdn.simpleicons.org/kde" />   | _Personal_ |
+| `sirius`  |                               <img width="18" src="https://cdn.simpleicons.org/nixos" />                                |            NixOS 26.11            |  <img width="18" src="https://cdn.simpleicons.org/kde" />  | _Personal_ |
+|  `work`   | <img width="18" src="https://cdn.simpleicons.org/kubuntu" /> <img width="18" src="https://cdn.simpleicons.org/nixos" /> |     Kubuntu 26.10 with `nix`      |  <img width="18" src="https://cdn.simpleicons.org/kde" />  |   _Work_   |
 | `minerva` |                               <img width="18" src="https://cdn.simpleicons.org/nixos" />                                | NixOS 26.11 ([See HomeLab][homelab]) |   -   |  _Server_  |
 
   [homelab]: https://codeberg.org/JesusMtnez/homelab
@@ -45,40 +46,6 @@ nix run --extra-experimental-features nix-command --extra-experimental-features 
 
 ```sh
 nixos-rebuild switch --use-remote-sudo --flake $HOME/.dotfiles/.
-```
-
-### MacOS setup
-
-Before attempting to use this dotfiles in macOS systems, we need to:
-
-1. Install _Command Line Tools_ (includes `git`)
-```sh
-xcode-select --install
-```
-
-2. Install `homebrew` using its latest [`pkg`][brew-pkg].
-
-```sh
-# Setup brew in PATH
-(echo; echo 'eval "$(/opt/homebrew/bin/brew shellenv)"') >> $HOME/.zprofile
-```
-
-3. Install `nix` using DeterminateSystems [`pkg`][nix-pkg].
-
-  [brew-pkg]: https://github.com/Homebrew/brew/releases
-  [nix-pkg]: https://install.determinate.systems/nix-installer-pkg/stable/Universal
-
-4. Setup `nix-darwin` applying the flake for the first time.
-
-```sh
-nix run nix-darwin -- switch --flake $HOME/.dotfiles/.
-```
-
-5. Switch to `$HOSTNAME` flake.
-
-```sh
-# Using nix-darwin, build and switch to your configuration
-darwin-rebuild switch --flake $HOME/.dotfiles/.
 ```
 
 ## Notes
